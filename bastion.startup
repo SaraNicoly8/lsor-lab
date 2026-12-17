@@ -8,5 +8,6 @@ chown -R dupla:dupla /home/dupla/.ssh
 chmod 700 /home/dupla/.ssh
 chmod 600 /home/dupla/.ssh/authorized_keys
 mkdir -p /run/sshd
+rm -f /etc/ssh/ssh_host_*
 ssh-keygen -A
 /usr/sbin/sshd
